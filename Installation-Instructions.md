@@ -34,7 +34,7 @@ python Calculator.py
 python Break_even_Plots.py
 
 # Run the City-specific Housing Availability Functionality
-python vcv.py
+python compare_cities.py
 ```
 
 ## Step 5 (Optional): Run One of the Test Files
