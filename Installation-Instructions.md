@@ -28,10 +28,10 @@ pip install -r requirements.txt
 There are three separate code files, each handling a different functionality. To execute the required functionality, run one of the following commands in the terminal:
 ```
 # Run the Outcome of Rent or Buy Functionality
-python Calculator.py
+python calculator.py
 
 # Run the Break-even Analysis Functionality
-python Break_even_Plots.py
+python break_even_plots.py
 
 # Run the City-specific Housing Availability Functionality
 python compare_cities.py
