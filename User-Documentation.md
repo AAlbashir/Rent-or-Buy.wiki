@@ -1,0 +1,95 @@
+# Prerequisites  
+### Supporting programs
+- [Python 3.x](https://www.python.org/downloads/)
+- [Git](https://git-scm.com/downloads/)
+
+### File(s)
+- [calculator.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/calculator.py)
+- [break_even_plots.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/break_even_plots.py)
+- [compare_cities.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/compare_cities.py)
+- [test_break_even_plots.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/test_break_even_plots.py)
+- [test_calculator.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/test_calculator.py)
+- [Data](https://github.com/AAlbashir/Rent-or-Buy/blob/main/data/USA%20DP04%20vacancy%20value%20cost.csv) for city comparison
+
+For detailed instructions, visit our [Installation Instructions](https://github.com/AAlbashir/Rent-or-Buy/wiki/Installation-Instructions).
+
+# Running the Program(s)
+## Main program: [*calculator.py*](https://github.com/AAlbashir/Rent-or-Buy/blob/main/calculator.py)
+
+### Step 1: Open file for editing
+Use a text editor to open the file. For example, in git bash on Windows you can type:  
+`$ nano calculator.py`
+
+### Step 2: Edit inputs
+1. Adjust input variables to desired values:
+![Screenshot of inputs section in Calculator.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/Calculator_inputs.png)
+2. Save file
+   * For example, by using 'ctrl' + 'S'
+
+### Step 3: Execute the program
+For example, in git bash you can type:  
+`$ python calculator.py`
+
+***Expected Output:***  
+Displays computations of renting cost and buying cost, as well as a recommendation based on those values   
+- *Rent Cost*:  
+- *Buy Cost*:  
+- *Recommendation*:
+
+
+## Analysis program (*primary*): [*break_even_plots.py*](https://github.com/AAlbashir/Rent-or-Buy/blob/main/break_even_plots.py)
+
+### Step 1: Adjust variable values in [calculator.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/calculator.py)
+For detailed instructions, visit [Main program](https://github.com/AAlbashir/Rent-or-Buy/wiki/_new#main-program-calculatorpy)
+
+### Step 2: Execute the program
+For example, in git bash you can type:  
+`$ python break_even_plots.py`
+
+### Step 3: Engage with plot images  
+
+1. Save the plot (*optional*)  
+Select the disk icon titled "Save the figure"  
+![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/save_plot_images.png)
+
+2. Close the plot  
+For Windows OS, select the "X" in the top-right corner  
+![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/close_plot_images.png)
+
+
+***Expected Output:***  
+Displays charts illustrating how the variables influence the costs of renting or buying
+- *Impact of Length of Stay on Rent vs. Buy Cost*
+- *Impact of Monthly Rent on Rent vs. Buy Cost*
+- *Impact of Home Price on Rent vs. Buy Cost*
+- *Impact of Down Payment on Rent vs. Buy Cost*
+- *Impact of Mortgage Rate on Rent vs. Buy Cost*
+- *Impact of Investment Interest Rate on Rent vs. Buy Cost*
+
+
+## Analysis program (*secondary*): [*compare_cities.py*](https://github.com/AAlbashir/Rent-or-Buy/blob/main/compare_cities.py)
+
+### Step 1: Execute the program
+For example, in git bash you can type:  
+`$ python break_even_plots.py`
+
+### Step 2: Engage with the plot image
+
+1. Resize display window (*if desired*)
+2. Configure subplots (*if needed*)
+   * Select the sliders icon title "Configure subplots"  
+![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/configure_subplots_icon.png)  
+   * Adjust subplot parameters to fit the display window  
+![Screenshot of the Subplot configuration tool](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/adjust_subplot_sliders.png)  
+3. Save the plot (*optional*)  
+Select the disk icon titled "Save the figure"  
+![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/save_plot_image.png)  
+4. Close the plot  
+For Windows OS, select the "X" in the top-right corner  
+![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/close_plot_image.png)  
+
+
+***Expected Output:***  
+Displays charts visualizing how housing availability (Vacant housing units) and Median home value relate to the Median buy cost and Median rent cost in selected cities.
+- *Vacancy & Cost*
+- *Home Value & Cost*  
