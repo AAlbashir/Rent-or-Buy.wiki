@@ -41,7 +41,7 @@ python vcv.py
 There are two test files, each testing a different functionality. To run a test, use one of the following commands in the terminal:
 ```
 # Run the test for Outcome of Rent or Buy Functionality
-python Calculator_test.py
+python test_calculator.py
 
 # Run the test for Break-even Analysis Functionality
 python test_break_even_plots.py
