@@ -84,7 +84,7 @@ select the "X" in the top-right corner
 ![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/test_result_image3.png)  
 ### *or*  
 right-click and select close or 'Alt' + F4  
-![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/test_result_image4.png)  
+![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/close_plot_image2.png)  
 
 ***Expected Output:***  
 Displays two (2) plots illustrating:  
