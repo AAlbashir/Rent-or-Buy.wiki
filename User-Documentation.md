@@ -32,6 +32,8 @@ Use a text editor to open the file. For example, in git bash on Windows you can 
 For example, in git bash you can type:  
 `$ python calculator.py`
 
+***
+
 ***Expected Output:***  
 Displays computations of renting cost and buying cost, as well as a recommendation based on those values   
 - *Rent Cost*:  
@@ -66,6 +68,7 @@ select the "X" in the top-right corner
 right-click and select close or 'Alt' + F4  
 ![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/close_plot_images2.png)
 
+***
 
 ***Expected Output:***  
 Displays six (6) charts illustrating how the variables influence the costs of renting or buying
@@ -106,6 +109,7 @@ select the "X" in the top-right corner
 right-click and select close or 'Alt' + F4  
 ![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/close_plot_image2.png)
 
+***
 
 ***Expected Output:***  
 Displays two (2) charts, side-by-side, visualizing how housing availability (Vacant housing units) and Median home value relate to the Median buy cost and Median rent cost in selected cities.
