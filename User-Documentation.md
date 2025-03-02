@@ -19,10 +19,14 @@ Use a text editor to open the file. For example, in git bash on Windows you can 
 `$ nano calculator.py`
 
 ### Step 2: Edit inputs
-1. Adjust input variables to desired values:
-![Screenshot of inputs section in Calculator.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/Calculator_inputs.png)
+1. Adjust input variables to desired values:  
+
+![Screenshot of inputs section in Calculator.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/Calculator_inputs.png)  
+
 2. Save file
-   * For example, by using 'ctrl' + 'S'
+   * For example, by using 'ctrl' + 's'  
+3. Exit the text editor  
+   * For example, by using 'ctrl' + 'x'
 
 ### Step 3: Execute the program
 For example, in git bash you can type:  
@@ -32,7 +36,9 @@ For example, in git bash you can type:
 Displays computations of renting cost and buying cost, as well as a recommendation based on those values   
 - *Rent Cost*:  
 - *Buy Cost*:  
-- *Recommendation*:
+- *Recommendation*:  
+
+![Screenshot of inputs section in Calculator.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/calculator_result.png)
 
 
 ## Analysis program (*primary*): [*break_even_plots.py*](https://github.com/AAlbashir/Rent-or-Buy/blob/main/break_even_plots.py)
@@ -75,7 +81,7 @@ Displays six (6) charts illustrating how the variables influence the costs of re
 
 ### Step 1: Execute the program
 For example, in git bash you can type:  
-`$ python break_even_plots.py`
+`$ python compare_cities.py`
 
 ### Step 2: Engage with the plot image  
 
@@ -85,7 +91,7 @@ For example, in git bash you can type:
 2. Configure subplots (*if needed*)
    * At the bottom of the window, select the sliders icon title "Configure subplots"  
 ![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/configure_subplots_icon.png)  
-   * Adjust subplot parameters to fit the display window  
+   * Adjust subplot parameters to fit the display window, then close the Subplot configuration tool window  
 ![Screenshot of the Subplot configuration tool](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/adjust_subplot_sliders.png)  
 
 3. Save the plot (*optional*)  
