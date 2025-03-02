@@ -46,17 +46,23 @@ For example, in git bash you can type:
 
 ### Step 3: Engage with plot images  
 
++__+ *Important*: ***Plots should generate for each variable and will need to be closed to continue.***  
+
 1. Save the plot (*optional*)  
-Select the disk icon titled "Save the figure"  
+At the bottom of the window, select the disk icon titled "Save the figure"  
 ![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/save_plot_images.png)
 
 2. Close the plot  
-For Windows OS, select the "X" in the top-right corner  
-![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/close_plot_images.png)
+- For Windows OS  
+select the "X" in the top-right corner  
+![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/close_plot_images.png)  
+### *or*  
+right-click and select close or 'Alt' + F4  
+![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/close_plot_images2.png)
 
 
 ***Expected Output:***  
-Displays charts illustrating how the variables influence the costs of renting or buying
+Displays six (6) charts illustrating how the variables influence the costs of renting or buying
 - *Impact of Length of Stay on Rent vs. Buy Cost*
 - *Impact of Monthly Rent on Rent vs. Buy Cost*
 - *Impact of Home Price on Rent vs. Buy Cost*
@@ -71,23 +77,31 @@ Displays charts illustrating how the variables influence the costs of renting or
 For example, in git bash you can type:  
 `$ python break_even_plots.py`
 
-### Step 2: Engage with the plot image
+### Step 2: Engage with the plot image  
+
++__+ *Important*: ***Plot should generate and will need to be closed to continue.***
 
 1. Resize display window (*if desired*)
 2. Configure subplots (*if needed*)
-   * Select the sliders icon title "Configure subplots"  
+   * At the bottom of the window, select the sliders icon title "Configure subplots"  
 ![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/configure_subplots_icon.png)  
    * Adjust subplot parameters to fit the display window  
 ![Screenshot of the Subplot configuration tool](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/adjust_subplot_sliders.png)  
+
 3. Save the plot (*optional*)  
-Select the disk icon titled "Save the figure"  
+At the bottom of the window, select the disk icon titled "Save the figure"  
 ![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/save_plot_image.png)  
+
 4. Close the plot  
-For Windows OS, select the "X" in the top-right corner  
+- For Windows OS  
+select the "X" in the top-right corner  
 ![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/close_plot_image.png)  
+### *or*  
+right-click and select close or 'Alt' + F4  
+![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/close_plot_image2.png)
 
 
 ***Expected Output:***  
-Displays charts visualizing how housing availability (Vacant housing units) and Median home value relate to the Median buy cost and Median rent cost in selected cities.
+Displays two (2) charts, side-by-side, visualizing how housing availability (Vacant housing units) and Median home value relate to the Median buy cost and Median rent cost in selected cities.
 - *Vacancy & Cost*
 - *Home Value & Cost*  
