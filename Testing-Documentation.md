@@ -28,6 +28,8 @@ For example, in git bash you can type:
 
 2. Close the plot ...For detailed instructions, visit our [User Documentation](https://github.com/AAlbashir/Rent-or-Buy/wiki/User-Documentation#step-3-engage-with-plot-images)  
 
+***
+
 ***Expected Output:***  
 Displays 120 plots illustrating tests for:  
 - *Valid inputs*  
@@ -47,6 +49,8 @@ For example, in git bash you can type:
 `$ python test_calculator.py`  
 ### *or*  
 `$ python test_calculator.py -v` for more detailed descriptions.  
+
+***
 
 ***Expected Output:***  
 Displays how many tests were run, the length of time to run the test(s), and the outcome of the test(s).  
@@ -68,6 +72,8 @@ For example, in git bash you can type:
 1. Adjust the plot **and/or** Save the plot (*optional*) ...For detailed instructions, visit our [User Documentation](https://github.com/AAlbashir/Rent-or-Buy/wiki/User-Documentation#step-2-engage-with-the-plot-image)  
 
 2. Close the plot ...For detailed instructions, visit our [User Documentation](https://github.com/AAlbashir/Rent-or-Buy/wiki/User-Documentation#step-2-engage-with-the-plot-image)  
+
+***
 
 ***Expected Output:***  
 Displays two (2) plots illustrating:  
