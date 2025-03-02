@@ -76,7 +76,7 @@ For example, in git bash you can type:
 
 1. Save the plot (*optional*)  
 At the bottom of the window, select the disk icon titled "Save the figure"  
-![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/save_plot_images.png)  
+![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/save_plot_image.png)  
 
 2. Close the plot
 - For Windows OS  
