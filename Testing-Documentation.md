@@ -24,18 +24,9 @@ For example, in git bash you can type:
 ### Step 2: Review, Save (if desired), and Close plots  
 +__+ *Important*: ***Plots should generate as each test case is executed and will need to be closed for the test(s) to continue.***  
 
-1. Save the plot (*optional*)  
-At the bottom of the window, select the disk icon titled "Save the figure"  
-![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/save_plot_images.png)  
+1. Save the plot (*optional*) ...For detailed instructions, visit our [User Documentation](https://github.com/AAlbashir/Rent-or-Buy/wiki/User-Documentation#step-3-engage-with-plot-images)  
 
-2. Close the plot
-- For Windows OS  
-select the "X" in the top-right corner  
-![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/close_plot_images.png)  
-### *or*  
-right-click and select close or 'Alt' + F4  
-![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/close_plot_images2.png)  
-
+2. Close the plot ...For detailed instructions, visit our [User Documentation](https://github.com/AAlbashir/Rent-or-Buy/wiki/User-Documentation#step-3-engage-with-plot-images)  
 
 ***Expected Output:***  
 Displays 120 plots illustrating tests for:  
@@ -74,17 +65,9 @@ For example, in git bash you can type:
 ### Step 2: Review, Save (if desired), and Close plots  
 +__+ *Important*: ***Plots should generate for the "test_plot_function" and will need to be closed for the test(s) to continue.***  
 
-1. Save the plot (*optional*)  
-At the bottom of the window, select the disk icon titled "Save the figure"  
-![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/save_plot_image.png)  
+1. Adjust the plot **and/or** Save the plot (*optional*) ...For detailed instructions, visit our [User Documentation](https://github.com/AAlbashir/Rent-or-Buy/wiki/User-Documentation#step-2-engage-with-the-plot-image)  
 
-2. Close the plot
-- For Windows OS  
-select the "X" in the top-right corner  
-![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/test_result_image3.png)  
-### *or*  
-right-click and select close or 'Alt' + F4  
-![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/close_plot_image2.png)  
+2. Close the plot ...For detailed instructions, visit our [User Documentation](https://github.com/AAlbashir/Rent-or-Buy/wiki/User-Documentation#step-2-engage-with-the-plot-image)  
 
 ***Expected Output:***  
 Displays two (2) plots illustrating:  
