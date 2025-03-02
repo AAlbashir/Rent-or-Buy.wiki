@@ -45,4 +45,7 @@ python test_calculator.py
 
 # Run the test for Break-even Analysis Functionality
 python test_break_even_plots.py
+
+#Run the test for City-specific Housing Availability Functionality
+python test_compare_cities.py
 ```
