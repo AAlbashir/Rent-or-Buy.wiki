@@ -89,7 +89,7 @@ right-click and select close or 'Alt' + F4
 ***Expected Output:***  
 Displays two (2) plots illustrating:  
 - The charts from [compare_cities.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/compare_cities.py)
-- An empty plot frame with chart and axes titles and evenly spaced tick marks from 0.0 to 1.0 on each axis that would be used in [compare_cities.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/compare_cities.py)
+- An empty plot frame with chart and axes titles, and evenly spaced tick marks from 0.0 to 1.0 on each axis that would be used in [compare_cities.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/compare_cities.py)
 
 as well as how many tests were run, the length of time to run the test(s), and the outcome of the test(s).  
 
