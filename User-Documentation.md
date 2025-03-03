@@ -128,7 +128,17 @@ Use a text editor to open the file. For example, in git bash on Windows you can 
 `$ nano qaulity_of_life.py`
 
 ### Step 2: Edit inputs
-1. Adjust city name for which to compute the Quality of Life Index:  
+1. Enter the city from the list of available cities.
+   * For example, Tulsa, OK
+2. Enter location, either City Centre or Outside City Centre.
+   * For example, City Centre 
+3. Enter number of bedrooms, either 1 or 3.  
+   * For example, 1
+2. Enter location, either City Centre or Outside City Centre.
+   * For example, City Centre 
+3. Enter number of bedrooms, either 1 or 3.  
+   * For example, 1
+Adjust city name for which to compute the Quality of Life Index:  
 
 ![Screenshot of city name in quality_of_life.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/Quality_of_Life_city_name.png)  
 
@@ -159,3 +169,32 @@ Computes Quality of Life Index for the specified city, evaluate the relative lev
 ![Screenshot of results of quality_of_life.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/Quality_of_Life_results.png)
 
 
+## Integrated program: [*Rent_or_Buy_Integrated.py*](https://github.com/AAlbashir/Rent-or-Buy/blob/main/Rent_or_Buy_Integrated)
+
+### Step 1: Execute the program
+For example, in git bash you can type:  
+`$ python Rent_or_Buy_Integrated.py`
+
+### Step 2: Enter inputs
+1. Adjust input variables to desired values:  
+
+![Screenshot of inputs section in Calculator.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/Calculator_inputs.png)  
+
+2. Save file
+   * For example, by using 'ctrl' + 's'  
+3. Exit the text editor  
+   * For example, by using 'ctrl' + 'x'
+
+### Step 3: Execute the program
+For example, in git bash you can type:  
+`$ python calculator.py`
+
+***
+
+***Expected Output:***  
+Displays computations of renting cost and buying cost, as well as a recommendation based on those values   
+- *Rent Cost*:  
+- *Buy Cost*:  
+- *Recommendation*:  
+
+![Screenshot of inputs section in Calculator.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/calculator_result.png)
