@@ -18,7 +18,7 @@ For detailed instructions, visit our [Installation Instructions](https://github.
 
 # Running the Test(s)
 ## [*test_break_even_plots.py*](https://github.com/AAlbashir/Rent-or-Buy/blob/main/test_break_even_plots.py) -- Unit tests for [break_even_plots.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/break_even_plots.py)
-## [*test_break_even_plots_in_Integrated.py*](https://github.com/AAlbashir/Rent-or-Buy/blob/main/test_break_even_plotsin_Integrated.py) -- Unit tests for [Rent_or_Buy_Integrated.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/Rent_or_Buy_Integrated.py)
+## [*test_break_even_plots_in_Integrated.py*](https://github.com/AAlbashir/Rent-or-Buy/blob/main/test_break_even_plots_in_Integrated.py) -- Unit tests for [Rent_or_Buy_Integrated.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/Rent_or_Buy_Integrated.py)
 
 ### Step 1: Execute the program
 
