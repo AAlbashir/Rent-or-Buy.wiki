@@ -149,6 +149,6 @@ Displays computations of renting cost and buying cost, as well as a recommendati
 - *Buy Cost*:  
 - *Recommendation*:  
 
-![Screenshot of inputs section in Calculator.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/calculator_result.png)
+![Screenshot of inputs section in Calculator.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/quality_of_life_results.png)
 
 
