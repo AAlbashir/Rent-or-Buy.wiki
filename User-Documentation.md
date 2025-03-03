@@ -179,6 +179,7 @@ For example, in git bash you can type:
 6. Enter investment interest rate (as percentage).  
    * For example, 5
 
+![Screenshot of inputs in Rent_or_Buy_Integrated.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/Rent_or_Buy_Integrated_inputs.png)  
 
 ***
 
