@@ -103,4 +103,5 @@ For example, in git bash you can type:
 ***Expected Output:***  
 Display that one test was run, the length of time to run the test, and the outcome of the test which is the quality of life metrics for all cities in the dataset.  
 
-![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/test_result_image2.png)
+![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/test_result_image6.png)
+![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/test_result_image7.png)
