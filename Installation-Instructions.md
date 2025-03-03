@@ -24,7 +24,7 @@ Run the following command to install required packages:
 pip install -r requirements.txt
 ```
 
-## Step 4: Run One of the Functionalities
+## Step 4: Run One of the Functionalities or Run them All Integrated
 There are three separate code files, each handling a different functionality. To execute the required functionality, run one of the following commands in the terminal:
 ```
 # Run the Outcome of Rent or Buy Functionality
@@ -35,10 +35,16 @@ python break_even_plots.py
 
 # Run the City-specific Housing Availability Functionality
 python compare_cities.py
+
+# Run the Quality of Life Metrics Functionality
+python quality_of_life.py
+
+# Run All Functionalities Integrated
+python Rent_or_Buy_Integrated.py
 ```
 
 ## Step 5 (Optional): Run One of the Test Files
-There are two test files, each testing a different functionality. To run a test, use one of the following commands in the terminal:
+There are test files for each functionality from their respective standalone implementations, as well as test files for the integrated code. To run a test, use one of the following commands in the terminal:
 ```
 # Run the test for Outcome of Rent or Buy Functionality
 python test_calculator.py
@@ -48,4 +54,13 @@ python test_break_even_plots.py
 
 # Run the test for City-specific Housing Availability Functionality
 python test_compare_cities.py
+
+# Run the test for Quality of Life Metrics Functionality
+python test_quality_of_life.py
+
+# Run the test for Functionalities for the Integrated code
+python test_calculator_in_Integrated.py
+python test_break_even_plots_in_Integrated.py
+python test_compare_cities_in_Integrated.py
+python test_quality_of_life_in_Integrated.py
 ```
