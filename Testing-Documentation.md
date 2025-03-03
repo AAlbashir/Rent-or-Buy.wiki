@@ -26,6 +26,8 @@ For example, in git bash you can type:
 `$ python test_break_even_plots.py`  
 ### *or*  
 `$ python test_break_even_plots.py -v` for more detailed descriptions.
+### *or*  
+`$ python test_break_even_plots_in_Integrated.py` to run form the integrated code Rent_or_Buy_Integrated.py
 
 ### Step 2: Review, Save (if desired), and Close plots  
 +__+ *Important*: ***Plots should generate as each test case is executed and will need to be closed for the test(s) to continue.***  
