@@ -144,7 +144,7 @@ For example, in git bash you can type:
 ***
 
 ***Expected Output:***  
-Computes Quality of Life Index for the specified city, categorize the level of all indices, and displays the city name and the values and level of the following: 
+Computes Quality of Life Index for the specified city, evaluate the relative level of all indices, and displays the city name and the values and levels of the following: 
 - *City*:
 - *Purchasing Power Index*:
 - *Safety Index*:
