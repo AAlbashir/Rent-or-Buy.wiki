@@ -7,6 +7,8 @@
 - [calculator.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/calculator.py)
 - [break_even_plots.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/break_even_plots.py)
 - [compare_cities.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/compare_cities.py)
+- [quality_of_life.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/quality_of_life.py)
+- [Rent_or_Buy_Integrated.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/Rent_or_Buy_Integrated.py)
 - [Data](https://github.com/AAlbashir/Rent-or-Buy/blob/main/data/USA%20DP04%20vacancy%20value%20cost.csv) for city comparison
 
 For detailed instructions, visit our [Installation Instructions](https://github.com/AAlbashir/Rent-or-Buy/wiki/Installation-Instructions).
