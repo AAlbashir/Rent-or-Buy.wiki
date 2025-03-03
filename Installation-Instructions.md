@@ -25,7 +25,7 @@ pip install -r requirements.txt
 ```
 
 ## Step 4: Run One of the Functionalities or Run them All Integrated
-There are three separate code files, each handling a different functionality. To execute the required functionality, run one of the following commands in the terminal:
+There are four standalone code files, each handling a different functionality. Additionally, there is an integrated code file. To execute a specific functionality, run one of the following commands in the terminal:
 ```
 # Run the Outcome of Rent or Buy Functionality
 python calculator.py
