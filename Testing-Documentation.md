@@ -8,6 +8,11 @@
 - [test_calculator.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/test_calculator.py)
 - [test_compare_cities.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/test_compare_cities.py)
 - [Test Data](https://github.com/AAlbashir/Rent-or-Buy/blob/main/data/test_data.csv) for [compare_cities.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/compare_cities.py) testing
+- [test_quality_of_life.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/test_quality_of_life.py)
+- [test_break_even_plots_in_Integrated.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/test_break_even_plots_in_Integrated.py)
+- [test_calculator_in_Integrated.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/test_calculator_in_Integrated.py)
+- [test_compare_cities_in_Integrated.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/test_compare_cities_in_Integrated.py)
+- [test_quality_of_life_in_Integrated.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/test_quality_of_life_in_Integrated.py)
 
 For detailed instructions, visit our [Installation Instructions](https://github.com/AAlbashir/Rent-or-Buy/wiki/Installation-Instructions).
 
