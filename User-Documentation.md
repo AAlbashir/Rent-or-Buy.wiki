@@ -144,10 +144,17 @@ For example, in git bash you can type:
 ***
 
 ***Expected Output:***  
-Displays computations of renting cost and buying cost, as well as a recommendation based on those values   
-- *Rent Cost*:  
-- *Buy Cost*:  
-- *Recommendation*:  
+Computes Quality of Life Index for the specified city, categorize the level of all indices, and displays the city name and the values and level of the following: 
+- *City*:
+- *Purchasing Power Index*:
+- *Safety Index*:
+- *Health Care Index*:
+- *Climate Index*:
+- *Cost Of Living Index*:
+- *Property Price to Income Ratio*:
+- *Traffic Commute Time Index*:
+- *Pollution Index*: 
+- *Quality of Life Index*:     
 
 ![Screenshot of results of quality_of_life.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/Quality_of_Life_results.png)
 
