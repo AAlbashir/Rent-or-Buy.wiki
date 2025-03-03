@@ -90,3 +90,17 @@ as well as how many tests were run, the length of time to run the test(s), and t
 ![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/test_result_image5.png)
 
 ## [*test_quality_of_life.py*](https://github.com/AAlbashir/Rent-or-Buy/blob/main/test_qualit_of_life.py) -- Unit tests for [quality_of_life.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/quality_of_life.py)
+
+### Step 1: Execute the program
+
+For example, in git bash you can type:  
+`$ python test_quality_of_life.py`  
+### *or*  
+`$ python test_quality_of_life.py -v` for more detailed descriptions.  
+
+***
+
+***Expected Output:***  
+Displays how many tests were run, the length of time to run the test(s), and the outcome of the test(s).  
+
+![Screenshot of a chart](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/test_result_image2.png)
