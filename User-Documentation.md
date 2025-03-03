@@ -10,6 +10,8 @@
 - [quality_of_life.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/quality_of_life.py)
 - [Rent_or_Buy_Integrated.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/Rent_or_Buy_Integrated.py)
 - [Data](https://github.com/AAlbashir/Rent-or-Buy/blob/main/data/USA%20DP04%20vacancy%20value%20cost.csv) for city comparison
+- [Data](https://github.com/AAlbashir/Rent-or-Buy/blob/main/data/Random%20Cities%20in%20USA%20(Quality%20of%20Life%20Index).xlsx) for quality of life
+- [Data](https://github.com/AAlbashir/Rent-or-Buy/blob/main/data/Random%20Cities%20in%20USA%20(Rent%20%26%20Buy).xlsx) for Rent or Buy Integrated
 
 For detailed instructions, visit our [Installation Instructions](https://github.com/AAlbashir/Rent-or-Buy/wiki/Installation-Instructions).
 
