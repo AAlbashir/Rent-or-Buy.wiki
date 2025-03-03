@@ -184,9 +184,8 @@ For example, in git bash you can type:
 ***
 
 ***Expected Output:***  
-Displays computations of renting cost and buying cost, as well as a recommendation based on those values   
-- *Rent Cost*:  
-- *Buy Cost*:  
-- *Recommendation*:  
-
-![Screenshot of inputs section in Calculator.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/calculator_result.png)
+Generates outputs for the following programs based on the provided inputs:  
+- *calculator.py*:  
+- *break_even_plots.py*:  
+- *compare_cities.py*:  
+- *quality_of_life.py*:
