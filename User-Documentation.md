@@ -165,31 +165,20 @@ Computes Quality of Life Index for the specified city, evaluate the relative lev
 For example, in git bash you can type:  
 `$ python Rent_or_Buy_Integrated.py`
 
-### Step 2: Edit inputs
+### Step 2: Enter inputs
 1. Enter the city from the list of available cities.
    * For example, Tulsa, OK
 2. Enter location, either City Centre or Outside City Centre.
    * For example, City Centre 
 3. Enter number of bedrooms, either 1 or 3.  
    * For example, 1
-2. Enter location, either City Centre or Outside City Centre.
-   * For example, City Centre 
-3. Enter number of bedrooms, either 1 or 3.  
-   * For example, 1
+4. Enter length of stay in years.
+   * For example, 10 
+5. Enter down payment in dollars.  
+   * For example, 50000
+6. Enter investment interest rate (as percentage).  
+   * For example, 5
 
-### Step 2: Enter inputs
-1. Adjust input variables to desired values:  
-
-![Screenshot of inputs section in Calculator.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/Calculator_inputs.png)  
-
-2. Save file
-   * For example, by using 'ctrl' + 's'  
-3. Exit the text editor  
-   * For example, by using 'ctrl' + 'x'
-
-### Step 3: Execute the program
-For example, in git bash you can type:  
-`$ python calculator.py`
 
 ***
 
