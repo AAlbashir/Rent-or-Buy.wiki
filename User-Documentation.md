@@ -119,3 +119,36 @@ right-click and select close or 'Alt' + F4
 Displays two (2) charts, side-by-side, visualizing how housing availability (Vacant housing units) and Median home value relate to the Median buy cost and Median rent cost in selected cities.
 - *Vacancy & Cost*
 - *Home Value & Cost*  
+
+
+## Analysis program (*tertiary*): [*quality_of_life.py*](https://github.com/AAlbashir/Rent-or-Buy/blob/main/quality_of_life.py)
+
+### Step 1: Open file for editing
+Use a text editor to open the file. For example, in git bash on Windows you can type:  
+`$ nano qaulity_of_life.py`
+
+### Step 2: Edit inputs
+1. Adjust city name for which to compute the Quality of Life Index:  
+
+![Screenshot of city name in quality_of_life.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/Quality_of_Life_city_name.png)  
+
+2. Save file
+   * For example, by using 'ctrl' + 's'  
+3. Exit the text editor  
+   * For example, by using 'ctrl' + 'x'
+
+### Step 3: Execute the program
+For example, in git bash you can type:  
+`$ python calculator.py`
+
+***
+
+***Expected Output:***  
+Displays computations of renting cost and buying cost, as well as a recommendation based on those values   
+- *Rent Cost*:  
+- *Buy Cost*:  
+- *Recommendation*:  
+
+![Screenshot of inputs section in Calculator.py](https://github.com/AAlbashir/Rent-or-Buy/blob/main/images/calculator_result.png)
+
+
