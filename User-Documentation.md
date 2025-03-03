@@ -139,7 +139,7 @@ Use a text editor to open the file. For example, in git bash on Windows you can 
 
 ### Step 3: Execute the program
 For example, in git bash you can type:  
-`$ python calculator.py`
+`$ python quality_of_life.py`
 
 ***
 
