@@ -58,7 +58,7 @@ python test_compare_cities.py
 # Run the test for Quality of Life Metrics Functionality
 python test_quality_of_life.py
 
-# Run the test for Functionalities for the Integrated code
+# Run tests for Functionalities for the Integrated code
 python test_calculator_in_Integrated.py
 python test_break_even_plots_in_Integrated.py
 python test_compare_cities_in_Integrated.py
