@@ -184,7 +184,7 @@ For example, in git bash you can type:
 ***
 
 ***Expected Output:***  
-Generates outputs for the following programs based on the provided inputs:  
+Generates all outputs for the following programs (as mentioned above) based on the provided inputs:  
 - *calculator.py*:  
 - *break_even_plots.py*:  
 - *compare_cities.py*:  
